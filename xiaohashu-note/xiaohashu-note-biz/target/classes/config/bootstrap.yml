@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: xiaohashu-note # 应用名称
+  profiles:
+    active: dev # 默认激活 dev 本地开发环境
+  cloud:
+    nacos:
+      server-addr: 127.0.0.1:8848 # 指定 Nacos 配置中心的服务器地址
+      discovery:
+        enabled: true # 启用服务发现
+        group: DEFAULT_GROUP # 所属组Q
+        namespace: xiaohashu # 命名空间
+      config:
+        namespace: public
+        file-extension: yaml
+        import-check:
+          enabled: false
+        # 关键：需要显式导入 Nacos 配置
+        shared-configs:
+          - data-id: dythread-nacos-example-dythread.yaml
+            group: DEFAULT_GROUP
+            refresh: true

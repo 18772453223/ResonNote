@@ -1,0 +1,5 @@
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaoha-framework/xiaoha-spring-boot-starter-biz-context/src/main/java/com/quanxiaoha/framework/biz/context/holder/LoginUserContextHolder.java
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaoha-framework/xiaoha-spring-boot-starter-biz-context/src/main/java/com/quanxiaoha/framework/biz/context/interceptor/FeignRequestInterceptor.java
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaoha-framework/xiaoha-spring-boot-starter-biz-context/src/main/java/com/quanxiaoha/framework/biz/context/filter/HeaderUserId2ContextFilter.java
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaoha-framework/xiaoha-spring-boot-starter-biz-context/src/main/java/com/quanxiaoha/framework/biz/context/config/ContextAutoConfiguration.java
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaoha-framework/xiaoha-spring-boot-starter-biz-context/src/main/java/com/quanxiaoha/framework/biz/context/config/FeignInterceptorAutoConfiguration.java

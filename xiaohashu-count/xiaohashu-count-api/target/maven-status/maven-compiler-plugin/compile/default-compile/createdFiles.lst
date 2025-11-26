@@ -1,0 +1,6 @@
+com/quanxiaoha/xiaohashu/count/dto/FindNoteCountsByIdsReqDTO.class
+com/quanxiaoha/xiaohashu/count/dto/FindNoteCountsByIdsReqDTO$FindNoteCountsByIdsReqDTOBuilder.class
+com/quanxiaoha/xiaohashu/count/dto/FindNoteCountsByIdRspDTO$FindNoteCountsByIdRspDTOBuilder.class
+com/quanxiaoha/xiaohashu/count/api/CountFeignApi.class
+com/quanxiaoha/xiaohashu/count/constant/ApiConstants.class
+com/quanxiaoha/xiaohashu/count/dto/FindNoteCountsByIdRspDTO.class

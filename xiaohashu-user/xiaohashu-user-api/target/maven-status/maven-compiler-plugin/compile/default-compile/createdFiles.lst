@@ -1,0 +1,16 @@
+com/quanxiaoha/xiaohashu/user/dto/req/FindUserByPhoneReqDTO$FindUserByPhoneReqDTOBuilder.class
+com/quanxiaoha/xiaohashu/user/dto/req/RegisterUserReqDTO$RegisterUserReqDTOBuilder.class
+com/quanxiaoha/xiaohashu/user/dto/req/FindUserByPhoneReqDTO.class
+com/quanxiaoha/xiaohashu/user/dto/req/RegisterUserReqDTO.class
+com/quanxiaoha/xiaohashu/user/dto/resp/FindUserByIdRspDTO.class
+com/quanxiaoha/xiaohashu/user/constant/ApiConstants.class
+com/quanxiaoha/xiaohashu/user/dto/req/FindUserByIdReqDTO.class
+com/quanxiaoha/xiaohashu/user/api/UserFeignApi.class
+com/quanxiaoha/xiaohashu/user/dto/req/UpdatePasswordReqDTO$UpdatePasswordReqDTOBuilder.class
+com/quanxiaoha/xiaohashu/user/dto/req/UpdatePasswordReqDTO.class
+com/quanxiaoha/xiaohashu/user/dto/resp/FindUserByPhoneRspDTO.class
+com/quanxiaoha/xiaohashu/user/dto/req/FindUsersByIdsReqDTO.class
+com/quanxiaoha/xiaohashu/user/dto/resp/FindUserByIdRspDTO$FindUserByIdRspDTOBuilder.class
+com/quanxiaoha/xiaohashu/user/dto/req/FindUsersByIdsReqDTO$FindUsersByIdsReqDTOBuilder.class
+com/quanxiaoha/xiaohashu/user/dto/resp/FindUserByPhoneRspDTO$FindUserByPhoneRspDTOBuilder.class
+com/quanxiaoha/xiaohashu/user/dto/req/FindUserByIdReqDTO$FindUserByIdReqDTOBuilder.class

@@ -1,0 +1,14 @@
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-oss/xiaohashu-oss-biz/src/main/java/com/quanxiaoha/xiaohashu/oss/biz/controller/TestFeignController.java
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-oss/xiaohashu-oss-biz/src/main/java/com/quanxiaoha/xiaohashu/oss/biz/config/MinioProperties.java
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-oss/xiaohashu-oss-biz/src/main/java/com/quanxiaoha/xiaohashu/oss/biz/controller/FileController.java
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-oss/xiaohashu-oss-biz/src/main/java/com/quanxiaoha/xiaohashu/oss/biz/factory/FileStrategyFactory.java
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-oss/xiaohashu-oss-biz/src/main/java/com/quanxiaoha/xiaohashu/oss/biz/strategy/FileStrategy.java
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-oss/xiaohashu-oss-biz/src/main/java/com/quanxiaoha/xiaohashu/oss/biz/strategy/impl/AliyunOSSFileStrategy.java
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-oss/xiaohashu-oss-biz/src/main/java/com/quanxiaoha/xiaohashu/oss/biz/config/MinioConfig.java
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-oss/xiaohashu-oss-biz/src/main/java/com/quanxiaoha/xiaohashu/oss/biz/exception/GlobalExceptionHandler.java
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-oss/xiaohashu-oss-biz/src/main/java/com/quanxiaoha/xiaohashu/oss/biz/service/FileServiceImpl.java
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-oss/xiaohashu-oss-biz/src/main/java/com/quanxiaoha/xiaohashu/oss/biz/enums/ResponseCodeEnum.java
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-oss/xiaohashu-oss-biz/src/main/java/com/quanxiaoha/xiaohashu/oss/biz/strategy/impl/MinioFileStrategy.java
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-oss/xiaohashu-oss-biz/src/main/java/com/quanxiaoha/xiaohashu/oss/biz/constant/BucketNameConstant.java
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-oss/xiaohashu-oss-biz/src/main/java/com/quanxiaoha/xiaohashu/oss/biz/service/FileService.java
+/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-oss/xiaohashu-oss-biz/src/main/java/com/quanxiaoha/xiaohashu/oss/biz/XiaohashuOssBizApplication.java

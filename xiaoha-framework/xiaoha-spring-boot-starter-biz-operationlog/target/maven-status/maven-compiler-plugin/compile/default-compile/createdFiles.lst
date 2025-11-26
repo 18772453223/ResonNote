@@ -1,0 +1,3 @@
+com/quanxiaoha/framework/biz/operationlog/config/ApiOperationLogAutoConfiguration.class
+com/quanxiaoha/framework/biz/operationlog/aspect/ApiOperationLog.class
+com/quanxiaoha/framework/biz/operationlog/aspect/ApiOperationLogAspect.class

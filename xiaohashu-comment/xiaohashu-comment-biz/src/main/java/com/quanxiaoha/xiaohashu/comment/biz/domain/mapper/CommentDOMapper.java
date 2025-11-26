@@ -1,0 +1,121 @@
+package com.quanxiaoha.xiaohashu.comment.biz.domain.mapper;
+
+import com.quanxiaoha.xiaohashu.comment.biz.domain.dataobject.CommentDO;
+import com.quanxiaoha.xiaohashu.comment.biz.model.bo.CommentBO;
+import com.quanxiaoha.xiaohashu.comment.biz.model.bo.CommentHeatBO;
+import org.apache.ibatis.annotations.Param;
+
+import java.util.List;
+
+public interface CommentDOMapper {
+    int deleteByPrimaryKey(Long id);
+
+    int insert(CommentDO record);
+
+    int insertSelective(CommentDO record);
+
+    CommentDO selectByPrimaryKey(Long id);
+
+    int updateByPrimaryKeySelective(CommentDO record);
+
+    int updateByPrimaryKey(CommentDO record);
+
+    /**
+     * 根据评论 ID 批量查询
+     * @param commentIds
+     * @return
+     */
+    List<CommentDO> selectByCommentIds(@Param("commentIds") List<Long> commentIds);
+
+    /**
+     * 批量插入评论
+     * @param comments
+     * @return
+     */
+    int batchInsert(@Param("comments") List<CommentBO> comments);
+
+    /**
+     * 批量更新热度值
+     * @param commentIds
+     * @param commentHeatBOS
+     * @return
+     */
+    int batchUpdateHeatByCommentIds(@Param("commentIds") List<Long> commentIds,
+                                    @Param("commentHeatBOS") List<CommentHeatBO> commentHeatBOS);
+
+    /**
+     * 查询一级评论下最早回复的评论
+     * @param parentId
+     * @return
+     */
+    CommentDO selectEarliestByParentId(Long parentId);
+
+    /**
+     * 更新评论的 first_reply_comment_id
+     * @param commentId
+     * @param firstReplyCommentId
+     * @return
+     */
+    int updateFirstReplyCommentIdByPrimaryKey(@Param("commentId") Long commentId, @Param("firstReplyCommentId") Long firstReplyCommentId);
+
+    /**
+     * 查询评论分页数据
+     * @param noteId
+     * @param offset
+     * @param pageSize
+     * @return
+     */
+    List<CommentDO> selectPageList(@Param("noteId") Long noteId,
+                                   @Param("offset") long offset,
+                                   @Param("pageSize") long pageSize);
+
+    /**
+     * 批量查询二级评论
+     * @param commentIds
+     * @return
+     */
+    List<CommentDO> selectTwoLevelCommentByIds(@Param("commentIds") List<Long> commentIds);
+
+    /**
+     * 查询热门评论
+     * @param noteId
+     * @return
+     */
+    List<CommentDO> selectHeatComments(Long noteId);
+
+    /**
+     * 查询一级评论下子评论总数
+     * @param commentId
+     * @return
+     */
+    Long selectChildCommentTotalById(Long commentId);
+
+    /**
+     * 查询二级评论分页数据
+     * @param parentId
+     * @param offset
+     * @param pageSize
+     * @return
+     */
+    List<CommentDO> selectChildPageList(@Param("parentId") Long parentId,
+                                        @Param("offset") long offset,
+                                        @Param("pageSize") long pageSize);
+
+
+    /**
+     * 批量查询计数数据
+     * @param commentIds
+     * @return
+     */
+    List<CommentDO> selectCommentCountByIds(@Param("commentIds") List<Long> commentIds);
+
+    /**
+     * 查询子评论
+     * @param parentId
+     * @param limit
+     * @return
+     */
+    List<CommentDO> selectChildCommentsByParentIdAndLimit(@Param("parentId") Long parentId,
+                                                          @Param("limit") int limit);
+
+}
