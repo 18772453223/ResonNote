@@ -1,9 +1,0 @@
-/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-user/xiaohashu-user-api/src/main/java/com/quanxiaoha/xiaohashu/user/dto/resp/FindUserByIdRspDTO.java
-/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-user/xiaohashu-user-api/src/main/java/com/quanxiaoha/xiaohashu/user/api/UserFeignApi.java
-/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-user/xiaohashu-user-api/src/main/java/com/quanxiaoha/xiaohashu/user/constant/ApiConstants.java
-/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-user/xiaohashu-user-api/src/main/java/com/quanxiaoha/xiaohashu/user/dto/req/FindUserByPhoneReqDTO.java
-/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-user/xiaohashu-user-api/src/main/java/com/quanxiaoha/xiaohashu/user/dto/resp/FindUserByPhoneRspDTO.java
-/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-user/xiaohashu-user-api/src/main/java/com/quanxiaoha/xiaohashu/user/dto/req/FindUsersByIdsReqDTO.java
-/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-user/xiaohashu-user-api/src/main/java/com/quanxiaoha/xiaohashu/user/dto/req/FindUserByIdReqDTO.java
-/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-user/xiaohashu-user-api/src/main/java/com/quanxiaoha/xiaohashu/user/dto/req/RegisterUserReqDTO.java
-/home/resonxu/workspace/java_workspace/xiaohashu/xiaohashu-user/xiaohashu-user-api/src/main/java/com/quanxiaoha/xiaohashu/user/dto/req/UpdatePasswordReqDTO.java

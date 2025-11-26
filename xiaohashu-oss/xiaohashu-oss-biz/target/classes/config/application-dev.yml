@@ -1,4 +1,0 @@
-minio:
-  endpoint: http://127.0.0.1:8002
-  accessKey: resonxu
-  secretKey: 178zxc4726
